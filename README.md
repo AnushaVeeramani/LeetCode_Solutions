@@ -46,6 +46,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0001-two-sum](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0001-two-sum/) | Easy |
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
 | [0202-happy-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0202-happy-number/) | Easy |
+| [0205-isomorphic-strings](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
@@ -152,6 +153,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0205-isomorphic-strings](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
