@@ -74,6 +74,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0202-happy-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0344-reverse-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
@@ -173,6 +174,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0242-valid-anagram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0290-word-pattern/) | Easy |
 | [0344-reverse-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0344-reverse-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
