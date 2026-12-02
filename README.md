@@ -37,6 +37,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -131,6 +132,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
