@@ -36,6 +36,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [1207-unique-number-of-occurrences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1929-concatenation-of-array/) | Easy |
@@ -54,6 +55,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +72,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0202-happy-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -90,6 +93,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
