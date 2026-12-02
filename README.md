@@ -24,6 +24,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0283-move-zeroes](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0414-third-maximum-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0605-can-place-flowers](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -61,4 +62,8 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0605-can-place-flowers](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0605-can-place-flowers/) | Easy |
 <!---LeetCode Topics End-->
