@@ -44,6 +44,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
 | [0202-happy-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
@@ -67,6 +68,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | ------- | ------- |
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0414-third-maximum-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0414-third-maximum-number/) | Easy |
@@ -131,4 +133,8 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
