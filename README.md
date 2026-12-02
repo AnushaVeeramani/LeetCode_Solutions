@@ -76,6 +76,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0344-reverse-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0557-reverse-words-in-a-string-iii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -174,6 +175,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0344-reverse-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0557-reverse-words-in-a-string-iii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0771-jewels-and-stones](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
