@@ -59,6 +59,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
+| [1189-maximum-number-of-balloons](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Two Pointers
@@ -98,6 +99,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [1189-maximum-number-of-balloons](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
@@ -163,6 +165,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
+| [1189-maximum-number-of-balloons](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
