@@ -31,6 +31,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0414-third-maximum-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0414-third-maximum-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0605-can-place-flowers](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
@@ -55,6 +56,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -158,6 +160,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0290-word-pattern](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
