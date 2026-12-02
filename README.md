@@ -35,6 +35,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0599-minimum-index-sum-of-two-lists](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0605-can-place-flowers](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
@@ -75,6 +76,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0344-reverse-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,6 +95,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0414-third-maximum-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0414-third-maximum-number/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
