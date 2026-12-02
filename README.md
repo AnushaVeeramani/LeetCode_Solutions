@@ -30,6 +30,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0414-third-maximum-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0414-third-maximum-number/) | Easy |
+| [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0605-can-place-flowers](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0605-can-place-flowers/) | Easy |
@@ -126,6 +127,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -165,4 +167,12 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
 <!---LeetCode Topics End-->
