@@ -48,6 +48,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -82,6 +83,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | ------- | ------- |
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -140,4 +142,9 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
