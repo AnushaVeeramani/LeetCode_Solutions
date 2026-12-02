@@ -19,6 +19,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0001-two-sum](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0027-remove-element/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
 | [0283-move-zeroes](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0414-third-maximum-number/) | Easy |
@@ -56,4 +57,8 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 <!---LeetCode Topics End-->
