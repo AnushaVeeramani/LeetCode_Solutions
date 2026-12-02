@@ -77,6 +77,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0345-reverse-vowels-of-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0392-is-subsequence](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Math
@@ -119,6 +120,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | ------- | ------- |
 | [0055-jump-game](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0392-is-subsequence](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0392-is-subsequence/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -177,6 +179,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0345-reverse-vowels-of-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0383-ransom-note](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0392-is-subsequence](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0771-jewels-and-stones](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0771-jewels-and-stones/) | Easy |
