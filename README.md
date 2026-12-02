@@ -26,6 +26,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -55,6 +56,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0202-happy-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0202-happy-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [0290-word-pattern](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0290-word-pattern/) | Easy |
@@ -205,6 +207,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0219-contains-duplicate-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
