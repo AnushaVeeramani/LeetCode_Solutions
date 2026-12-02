@@ -31,6 +31,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0414-third-maximum-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0414-third-maximum-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0605-can-place-flowers](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0605-can-place-flowers/) | Easy |
+| [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -45,6 +46,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0217-contains-duplicate](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -117,4 +119,16 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0202-happy-number/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 <!---LeetCode Topics End-->
