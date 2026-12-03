@@ -100,6 +100,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2485-find-the-pivot-integer](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/2485-find-the-pivot-integer/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,6 +165,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [1480-running-sum-of-1d-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2485-find-the-pivot-integer](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/2574-left-and-right-sum-differences/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
