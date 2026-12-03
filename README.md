@@ -48,6 +48,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [1480-running-sum-of-1d-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
@@ -159,6 +160,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
