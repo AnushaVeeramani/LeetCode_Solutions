@@ -53,6 +53,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [1929-concatenation-of-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2574-left-and-right-sum-differences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/2574-left-and-right-sum-differences/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -163,6 +164,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [1480-running-sum-of-1d-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2574-left-and-right-sum-differences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/2574-left-and-right-sum-differences/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
