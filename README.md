@@ -62,6 +62,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0001-two-sum/) | Easy |
+| [0146-lru-cache](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0146-lru-cache/) | Medium |
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
 | [0202-happy-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0202-happy-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0205-isomorphic-strings/) | Easy |
@@ -185,10 +186,12 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0146-lru-cache/) | Medium |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0146-lru-cache/) | Medium |
 | [0155-min-stack](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0155-min-stack/) | Medium |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 ## Hash Function
@@ -261,4 +264,8 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
