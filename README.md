@@ -42,6 +42,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0643-maximum-average-subarray-i](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 | [0724-find-pivot-index](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0724-find-pivot-index/) | Easy |
+| [0733-flood-fill](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1052-grumpy-bookstore-owner](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1052-grumpy-bookstore-owner/) | Medium |
@@ -163,6 +164,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0733-flood-fill](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0733-flood-fill/) | Easy |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Prefix Sum
@@ -226,10 +228,12 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0733-flood-fill](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0733-flood-fill/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0733-flood-fill](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0733-flood-fill/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
