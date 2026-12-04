@@ -41,6 +41,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0643-maximum-average-subarray-i](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0705-design-hashset](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0705-design-hashset/) | Easy |
 | [0724-find-pivot-index](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0724-find-pivot-index/) | Easy |
+| [0739-daily-temperatures](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1052-grumpy-bookstore-owner](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
@@ -244,8 +245,13 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0155-min-stack](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0155-min-stack/) | Medium |
+| [0739-daily-temperatures](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0739-daily-temperatures/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0020-valid-parentheses/) | Easy |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0739-daily-temperatures](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0739-daily-temperatures/) | Medium |
 <!---LeetCode Topics End-->
