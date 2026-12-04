@@ -45,6 +45,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0733-flood-fill](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0994-rotting-oranges](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -165,6 +166,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0733-flood-fill/) | Easy |
+| [0994-rotting-oranges](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Prefix Sum
@@ -234,6 +236,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0733-flood-fill/) | Easy |
+| [0994-rotting-oranges](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0994-rotting-oranges/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
