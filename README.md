@@ -17,6 +17,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0027-remove-element/) | Easy |
 | [0053-maximum-subarray](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0053-maximum-subarray/) | Medium |
@@ -194,6 +195,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0205-isomorphic-strings](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0242-valid-anagram/) | Easy |
@@ -231,4 +233,8 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
