@@ -20,6 +20,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0014-longest-common-prefix](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0027-remove-element/) | Easy |
+| [0051-n-queens](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0066-plus-one/) | Easy |
@@ -278,4 +279,12 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0146-lru-cache/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0051-n-queens/) | Hard |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
