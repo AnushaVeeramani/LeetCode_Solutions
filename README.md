@@ -29,6 +29,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0134-gas-station](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0134-gas-station/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0169-majority-element](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0169-majority-element/) | Easy |
+| [0213-house-robber-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0213-house-robber-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
@@ -147,6 +148,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | [0055-jump-game](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0055-jump-game/) | Medium |
 | [0070-climbing-stairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0213-house-robber-ii](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0213-house-robber-ii/) | Medium |
 | [0392-is-subsequence](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0392-is-subsequence/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
