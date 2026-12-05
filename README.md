@@ -105,6 +105,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0066-plus-one/) | Easy |
+| [0070-climbing-stairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -144,6 +145,7 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0055-jump-game/) | Medium |
+| [0070-climbing-stairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0392-is-subsequence](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0392-is-subsequence/) | Easy |
 ## Greedy
@@ -287,4 +289,8 @@ Solutions are automatically synchronized from LeetCode to GitHub.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0051-n-queens/) | Hard |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/AnushaVeeramani/LeetCode_Solutions/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
